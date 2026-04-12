@@ -11,7 +11,7 @@ import ThemeCustomizerToggle from "./components/theme/ThemeCustomizerToggle.vue"
 const { Layout: ThemeLayout } = Theme;
 const drawerOpen = ref(false);
 const route = useRoute();
-const isHomePage = computed(() => route.path === "/baklavue/");
+const isHomePage = computed(() => route.path === "/" || route.path === "/index.html");
 
 function openDrawerFromHash() {
   if (

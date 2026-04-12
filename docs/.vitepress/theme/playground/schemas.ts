@@ -46,7 +46,7 @@ export interface ComponentSchema {
   component: string;
   /** Components that use v-model need special handling in preview/code */
   usesVModel?: boolean;
-  /** Docs path (e.g. /components/button). Base /baklavue/ is prepended by VitePress. */
+  /** Docs path (e.g. /components/button). VitePress prepends `base` from config. */
   docsLink?: string;
   props: PropSchema[];
 }

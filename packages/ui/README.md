@@ -69,8 +69,8 @@ All components use the `Bv-` prefix and support TypeScript, `v-model`, Vue event
 
 ## Documentation
 
-- [Full docs](https://erbilnas.github.io/baklavue/) — Guide and examples
-- [Components](https://erbilnas.github.io/baklavue/components/) — Component reference
+- [Full docs](https://baklavue.erbilnas.com/) — Guide and examples
+- [Components](https://baklavue.erbilnas.com/components/) — Component reference
 
 ## License
 

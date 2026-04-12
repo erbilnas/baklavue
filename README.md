@@ -119,10 +119,10 @@ All components support TypeScript types, `v-model`, Vue events, reactive props, 
 
 ## Resources
 
-- [**Documentation**](https://erbilnas.github.io/baklavue/) — Full docs with interactive examples
-- [**Getting Started**](https://erbilnas.github.io/baklavue/guide/getting-started) — Setup and first steps
-- [**MCP Guide**](https://erbilnas.github.io/baklavue/guide/mcp) — Use with AI assistants
-- [**Components**](https://erbilnas.github.io/baklavue/components/) — All components with examples
+- [**Documentation**](https://baklavue.erbilnas.com/) — Full docs with interactive examples
+- [**Getting Started**](https://baklavue.erbilnas.com/guide/getting-started) — Setup and first steps
+- [**MCP Guide**](https://baklavue.erbilnas.com/guide/mcp) — Use with AI assistants
+- [**Components**](https://baklavue.erbilnas.com/components/) — All components with examples
 - [**GitHub**](https://github.com/erbilnas/baklavue) — Source code and contributions
 
 ---
@@ -135,7 +135,7 @@ All components support TypeScript types, `v-model`, Vue events, reactive props, 
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-See the [Contributing Guide](https://erbilnas.github.io/baklavue/guide/contributing) for details.
+See the [Contributing Guide](https://baklavue.erbilnas.com/guide/contributing) for details.
 
 ---
 
