@@ -1,0 +1,12 @@
+node_modules
+**/node_modules
+.git
+.github
+.husky
+.cursor
+dist
+**/.vitepress/cache
+**/.vitepress/dist
+coverage
+**/*.log
+.DS_Store

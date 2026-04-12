@@ -1,12 +1,12 @@
 <script setup>
-import { useRouter } from "vitepress";
+import { useRouter, withBase } from "vitepress";
 
 const router = useRouter();
 
 const bannerActions = [
   {
     label: "Changelog",
-    onClick: () => router.go("/baklavue/changelog"),
+    onClick: () => router.go(withBase("/changelog")),
   },
 ];
 </script>

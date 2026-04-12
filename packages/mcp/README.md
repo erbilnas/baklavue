@@ -69,4 +69,4 @@ bun run build
 
 ## Documentation
 
-See the [MCP Guide](https://erbilnas.github.io/baklavue/guide/mcp) for full setup instructions and usage examples.
+See the [MCP Guide](https://baklavue.erbilnas.com/guide/mcp) for full setup instructions and usage examples.
