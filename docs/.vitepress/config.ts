@@ -2,6 +2,23 @@ import { resolve } from "path";
 import { defineConfig } from "vitepress";
 import { tabsMarkdownPlugin } from "vitepress-plugin-tabs";
 
+function normalizeDocsBase(v: string | undefined): string {
+  let b = (v ?? "/").trim();
+  if (!b.startsWith("/")) b = `/${b}`;
+  if (b !== "/" && !b.endsWith("/")) b = `${b}/`;
+  return b;
+}
+
+function normalizeDocsHost(v: string | undefined): string {
+  return (v ?? "https://baklavue.erbilnas.com").replace(/\/+$/, "");
+}
+
+const docsBase = normalizeDocsBase(process.env.DOCS_BASE);
+const docsHost = normalizeDocsHost(process.env.DOCS_HOST);
+const docsHostTrailingSlash = `${docsHost}/`;
+const faviconHref = `${docsBase}logo.png`;
+const ogImageUrl = `${docsHost}/logo.png`;
+
 const badge = (label: string, type: "wip" | "new" | "broken") =>
   ` <span class="VPBadge ${type === "wip" ? "warning" : type === "new" ? "tip" : type === "broken" ? "error" : "info"}">${label.toUpperCase()}</span>`;
 
@@ -13,14 +30,14 @@ export default defineConfig({
   },
   title: "BaklaVue",
   description: "Vue 3 UI kit for Trendyol Baklava Design System",
-  base: "/baklavue/",
+  base: docsBase,
 
   sitemap: {
-    hostname: "https://erbilnas.github.io/baklavue/",
+    hostname: docsHostTrailingSlash,
   },
 
   head: [
-    ["link", { rel: "icon", href: "/baklavue/logo.png" }],
+    ["link", { rel: "icon", href: faviconHref }],
     ["link", { rel: "preconnect", href: "https://fonts.googleapis.com" }],
     [
       "link",
@@ -52,14 +69,14 @@ export default defineConfig({
       "meta",
       {
         property: "og:image",
-        content: "https://erbilnas.github.io/baklavue/logo.png",
+        content: ogImageUrl,
       },
     ],
     [
       "meta",
       {
         property: "og:url",
-        content: "https://erbilnas.github.io/baklavue/",
+        content: docsHostTrailingSlash,
       },
     ],
     ["meta", { property: "og:site_name", content: "BaklaVue" }],
@@ -82,7 +99,7 @@ export default defineConfig({
       "meta",
       {
         name: "twitter:image",
-        content: "https://erbilnas.github.io/baklavue/logo.png",
+        content: ogImageUrl,
       },
     ],
   ],
